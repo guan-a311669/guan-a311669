@@ -33,14 +33,14 @@
 > 團隊專案以代稱呈現，僅列個人參與範圍；原始碼未公開。
 
 **專案 B｜即時互動前端開發（進行中）**
-`JavaScript` `p5.js` `Three.js` `SSE` `RWD`
+`JavaScript` `RWD`
 
-負責互動視覺、展演控制台、時間軸與轉場；串接 SSE 感測資料，實作動作時間補償、動作映射及回放模組，建立 4 項測試驗證對應邏輯。
+參與團隊專案的前端開發與測試。因保密約定，不公開細節。
 
 **專案 A｜平台開發與軟體品質驗證（QA）**
-`UI/UX` `Python` `pytest` `GitHub Actions` `CI/CD`
+`Python` `pytest`
 
-前期參與介面規劃，後期負責登入註冊、訂單等 API 自動化測試，撰寫 CI/CD 測試流程，並參與程式碼審查與缺陷追蹤。
+參與團隊專案的介面規劃與軟體測試。因保密約定，不公開細節。
 
 **MEDBALANCE 醫療資源決策支援平台（自主學習 PoC）**
 `HTML` `CSS` `JavaScript` `Python` `ELK` `FastAPI` `Docker`

@@ -4,7 +4,7 @@
 
 ### 用資料探索問題，用 AI 打造解決方案。
 
-**FDE Career Direction ・ AI Applications ・ Data Analytics ・ System Integration**
+**Frontend Development ・ AI Applications ・ System Integration**
 
 </div>
 
@@ -12,24 +12,46 @@
 
 ## 👋 關於
 
-你好，我是 **章魚** 🐙（張繕薇 Shan-Wei Chang）。
+你好，我是 **張繕薇 Tako** 🐙（Shan-Wei Chang）。
 
 歡迎來到 **墨海研究室**。
 
-我具備護理與視光背景，透過資料分析及 AI 專案實作，持續學習軟體開發與系統整合。我希望展示的不只是技術本身，而是如何理解需求，把資料、模型與視覺化整合成可操作的解決方案。
+具護理與視光背景，從護理資訊課程接觸流程架構與 APP 應用概念，進而投入資訊技術學習。完成 450 小時資料分析與 AI 商業智慧培訓，現參與 AI 新秀 FDE 專班。
 
-### 🎯 求職方向（依意願排序）
+具前端互動、SSE 即時資料串接、API 測試、CI/CD 及 AI 輔助開發實作經驗，重視需求釐清、資料品質與跨角色協作。
 
-1. **FDE 前線部署工程師**：結合需求溝通、技術實作、應用導入與問題排除
-2. **後端工程師**：從 Python 與資料庫專案經驗出發，持續學習 API 與服務端開發
-3. **資料工程師**：延伸資料整理與 SQLite 實作，持續學習 ETL 與資料管線建置
+### 🎯 求職方向
 
-> 目前參加 AI 新秀／FDE 培訓；以上為求職與學習方向，並非已任職職稱。
+**前端開發｜AI 應用與軟體系統整合**
+
+🔗 [個人作品集網站](https://guan-a311669.github.io/GitHub-Page/)
+
+---
+
+## 📌 重點專案｜團隊貢獻與自主學習
+
+> 團隊專案以代稱呈現，僅列個人參與範圍；原始碼未公開。
+
+**專案 B｜即時互動前端開發（進行中）**
+`JavaScript` `p5.js` `Three.js` `SSE` `RWD`
+
+負責互動視覺、展演控制台、時間軸與轉場；串接 SSE 感測資料，實作動作時間補償、動作映射及回放模組，建立 4 項測試驗證對應邏輯。
+
+**專案 A｜平台開發與軟體品質驗證（QA）**
+`UI/UX` `Python` `pytest` `GitHub Actions` `CI/CD`
+
+前期參與介面規劃，後期負責登入註冊、訂單等 API 自動化測試，撰寫 CI/CD 測試流程，並參與程式碼審查與缺陷追蹤。
+
+**MEDBALANCE 醫療資源決策支援平台（自主學習 PoC）**
+`HTML` `CSS` `JavaScript` `Python` `ELK` `FastAPI` `Docker`
+
+整合 159 筆行政區統計及 5,000 筆模擬門診資料；建置客製化前端、六個索引、八個 API 路由模組及 11 個 Kibana 儲存物件。
 
 ---
 
 ## 🛠 技術工具
 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -40,11 +62,11 @@
 
 ---
 
-# 🚀 精選作品
+# 🚀 公開專案實作
 
 ---
 
-## ❤️ AI 心血管疾病預測與健康管理系統
+## ❤️ AI 心血管風險預測系統
 
 <p align="center">
   <img src="./heart.png" width="900" alt="AI 心血管疾病預測與健康管理系統">
@@ -85,7 +107,7 @@
 
 ---
 
-## 📈 AI 台股預測分析系統
+## 📈 AI 台股智慧分析平台
 
 <p align="center">
   <img src="./stock.png" width="900" alt="AI 台股預測分析系統">
@@ -106,7 +128,7 @@
 
 ### 🛠 技術
 
-`Python` `Pandas` `SQLite` `Scikit-learn` `XGBoost` `LightGBM` `Streamlit` `Plotly`
+`Python` `Pandas` `SQLite` `Scikit-learn` `Streamlit` `Plotly`
 
 ### 🔗 作品連結
 
@@ -118,13 +140,13 @@
 
 ---
 
-## 📊 Healthcare Outpatient Analytics Dashboard
+## 📊 醫療門診分析儀表板
 
 <p align="center">
   <img src="./powerbi.png" width="900" alt="Healthcare Outpatient Analytics Dashboard">
 </p>
 
-> 以 Power BI 建立的醫療門診互動式商業智慧儀表板，協助快速理解醫療資源與門診資訊。
+> 使用**模擬醫療資料**，以 Power BI 完成資料模型、DAX 指標與四頁互動式門診分析。
 
 ### ✨ Dashboard 亮點
 
@@ -153,36 +175,25 @@
 
 # 🧩 技術能力
 
-### 💻 Programming
-`Python` `SQL`
+**可獨立實作**
+`Power BI` `Power Query` `DAX` `Git / GitHub`
 
-### 📊 Data Analytics
-`Pandas` `NumPy` `Scikit-learn`
+**具專案實作經驗**
+- 前端與互動視覺：`HTML` `CSS` `JavaScript` `RWD` `p5.js` `Three.js` `SSE`
+- 資料與 API：`Python` `Pandas` `SQL` `FastAPI` `ELK` `Streamlit` `SQL Server` `SQLite` `PostgreSQL`
+- 測試與工程流程：`pytest` `API 測試` `GitHub Actions` `CI/CD` `Docker`
 
-### 📈 Business Intelligence
-`Power BI` `DAX` `Power Query`
-
-### 🎨 Visualization
-`Plotly` `Matplotlib`
-
-### 🗄 Database
-`SQLite`
-
-### 🤖 AI / Machine Learning
-`Classification` `Model Evaluation` `Explainability` `XGBoost` `LightGBM`
-
-### 🌐 Deployment
-`Streamlit` `GitHub`
+**課程接觸與持續學習**
+`LLM / 模型 API` `Tool Calling` `Linux` `React` `RAG` `AI Agent` `機器學習` `AI 輔助開發`
 
 ---
 
-# 🎯 培訓與目前學習
+# 🎯 培訓與證照
 
-- **AI 與商業資料分析人才班（2026/04–08，已完成）**：Python、SQL、Power BI、機器學習與互動式成果展示
-- **AI 新秀／FDE 培訓（2026/10 起，受訓中）**：HTML、CSS、Bootstrap、JavaScript、Linux 基礎、SSH
-- **後續學習方向**：API、Docker、Local LLM、RAG、AI 系統整合及資料管線
-
-> 專案實作、目前學習和後續規劃分開列示；開發過程搭配 AI 工具協助，持續加強語法理解、除錯與獨立實作能力。
+- **AI 新秀人才培育計畫｜FDE101**（2026/10/01 起，500 小時課程規劃・培訓中）
+- **健行科技大學｜資料分析與 AI 商業智慧班**（2026/04/27–08/07，450 小時・通過考核結訓）
+- **Microsoft AB-730** AI Business Professional（2026/11/18）
+- **Microsoft PL-900** Power Platform Fundamentals（2026/11/22）
 
 ---
 
